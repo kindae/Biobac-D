@@ -94,7 +94,8 @@ Site web : https://kinda-e.com
 E-mail d'assistance : (à renseigner — adresse visible publiquement sur la fiche)
 Chaîne YouTube : https://youtube.com/@svt_kindae
 Chaîne WhatsApp : https://whatsapp.com/channel/0029VaIeMW2CRs1iFq2gpS3I
-Règles de confidentialité : (adresse web obligatoire, à renseigner — voir section 8)
+Règles de confidentialité : adresse web de la page regles-de-confidentialite.html
+  une fois mise en ligne (par exemple https://kinda-e.com/biologiebac/confidentialite)
 
 
 6. ÉLÉMENTS GRAPHIQUES (fournis dans ce dossier)
@@ -170,9 +171,10 @@ Vérifiez ces réponses avec la page officielle de Google « Préparer la
 divulgation des données pour Google Play » du SDK Mobile Ads, qui peut évoluer.
 
 Règles de confidentialité : Google exige une adresse web publique dès qu'une
-application contient des annonces. La page doit indiquer que l'application ne
-collecte rien elle-même et que Google AdMob utilise l'identifiant publicitaire
-pour afficher des annonces. Elle peut être hébergée sur kinda-e.com.
+application contient des annonces. Le texte est fourni dans ce dossier :
+  regles-de-confidentialite.html   page prête à mettre en ligne
+  regles-de-confidentialite.txt    le même texte, sans mise en forme
+Avant de publier la page, remplacez [VOTRE ADRESSE E-MAIL DE CONTACT].
 
 
 9. AVANT D'ENVOYER

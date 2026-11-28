@@ -5,6 +5,7 @@ Tout ce qu'il faut pour remplir la fiche de l'application dans la Play Console.
 | Fichier | Usage |
 |---|---|
 | `fiche-play-store.txt` | textes à copier-coller et réponses aux questionnaires |
+| `regles-de-confidentialite.html` / `.txt` | règles de confidentialité, à mettre en ligne puis à déclarer dans la Play Console |
 | `icone-512.png` | icône de la fiche (512 x 512) |
 | `image-illustration.png` | image d'illustration, « feature graphic » (1024 x 500) |
 | `captures/` | 8 captures d'écran téléphone (1080 x 1920) |
