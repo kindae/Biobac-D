@@ -1,0 +1,189 @@
+FICHE GOOGLE PLAY — BIOLOGIEBAC : TERMINALE D
+==============================================
+
+Tout ce qui suit se copie-colle dans la Play Console.
+Les limites de longueur de Google sont indiquées entre parenthèses.
+
+
+1. INFORMATIONS DE BASE
+-----------------------
+
+Nom de l'application (30 caractères max) :
+BiologieBac : Terminale D
+
+Description courte (80 caractères max) :
+Cours, QCM, exercices et sujets corrigés de SVT pour réussir le Bac D.
+
+Package : com.mcorp.biobac
+Version : 1.0 (code 1)
+Langue par défaut : Français (fr-FR)
+Type : Application
+Catégorie : Enseignement
+Prix : Gratuit
+Contient des annonces : Oui
+Achats intégrés : Non
+Android minimum : 7.0 (SDK 24) — SDK cible : 36
+
+
+2. DESCRIPTION COMPLÈTE (4000 caractères max)
+---------------------------------------------
+
+BiologieBac est l'application de révision de SVT pensée pour les élèves de Terminale D. Tout le programme tient dans votre poche : le cours complet, des questions de cours, des QCM, des exercices et les sujets du Bac, tous corrigés.
+
+Le contenu est enregistré dans l'application : vous révisez partout, même sans connexion Internet. Aucun compte à créer.
+
+📚 COURS INTÉGRAL
+43 leçons classées par chapitre : la cellule, la vie cellulaire, la reproduction, la génétique, le système nerveux, l'activité cardiaque, les relations humorales, le milieu intérieur et l'immunologie. Les leçons sont illustrées de schémas que vous pouvez agrandir.
+
+✅ 25 QCM CORRIGÉS
+Cochez vos réponses, validez, et obtenez aussitôt votre note sur 20. La correction s'affiche en couleur, question par question. Votre meilleur score est conservé pour mesurer vos progrès.
+
+❓ QUESTIONS DE COURS
+19 séries de questions pour mémoriser l'essentiel. Réfléchissez d'abord, puis affichez la réponse quand vous êtes prêt.
+
+✏️ EXERCICES CORRIGÉS
+12 séries d'exercices pour vous entraîner sur un point précis du programme, chacune avec sa proposition de corrigé.
+
+📝 SUJETS DU BAC D
+40 sujets des sessions 2013 à 2023, premier et second tour, accompagnés de leur proposition de corrigé pour vous entraîner dans les conditions de l'examen.
+
+🎯 MÉTHODOLOGIE ET CONSEILS
+Apprenez à analyser une expérience, à interpréter des résultats et à formuler une hypothèse. Retrouvez aussi des conseils pratiques d'organisation pour le jour de l'examen.
+
+POUR MIEUX RÉVISER
+• Suivi de progression : voyez d'un coup d'œil ce que vous avez terminé.
+• Reprise : retrouvez votre dernière lecture dès l'ouverture.
+• Recherche : trouvez une notion dans tout le contenu.
+• Favoris : gardez sous la main les leçons importantes.
+• Mode sombre et taille du texte réglable pour le confort de lecture.
+• Schémas zoomables et tableaux lisibles sur petit écran.
+
+BiologieBac est gratuite. Elle est financée par la publicité, qui n'apparaît jamais pendant la lecture d'une leçon ni pendant un QCM.
+
+Les corrigés sont des propositions rédigées pour vous aider à réviser ; ils ne remplacent pas les cours de votre professeur.
+
+Bonne révision et bon courage pour le Bac !
+
+Une application Kinda-e — https://kinda-e.com
+
+
+3. NOUVEAUTÉS DE CETTE VERSION (500 caractères max)
+---------------------------------------------------
+
+Première version de BiologieBac : Terminale D.
+• Cours intégral de SVT en 43 leçons
+• 25 QCM avec note et correction immédiates
+• Questions de cours, exercices et 40 sujets du Bac corrigés
+• Suivi de progression, recherche, favoris
+• Mode sombre et taille du texte réglable
+
+
+4. MOTS-CLÉS UTILES (à placer dans les tags proposés par la Play Console)
+------------------------------------------------------------------------
+
+SVT, Bac D, Terminale D, biologie, baccalauréat, révision, QCM, annales,
+sujets corrigés, exercices corrigés, cours, génétique, immunologie
+
+Tags Play Console suggérés : Enseignement ; Guides d'étude ; Sciences
+
+
+5. COORDONNÉES
+--------------
+
+Site web : https://kinda-e.com
+E-mail d'assistance : (à renseigner — adresse visible publiquement sur la fiche)
+Chaîne YouTube : https://youtube.com/@svt_kindae
+Chaîne WhatsApp : https://whatsapp.com/channel/0029VaIeMW2CRs1iFq2gpS3I
+Règles de confidentialité : adresse web de la page regles-de-confidentialite.html
+  une fois mise en ligne (par exemple https://kinda-e.com/biologiebac/confidentialite)
+
+
+6. ÉLÉMENTS GRAPHIQUES (fournis dans ce dossier)
+------------------------------------------------
+
+Icône de l'application ........ icone-512.png            512 x 512, PNG
+Image d'illustration .......... image-illustration.png   1024 x 500, PNG
+Captures d'écran téléphone .... captures/                1080 x 1920, PNG (8 fichiers)
+
+Ordre conseillé des captures :
+  01-accueil.png     Toute la SVT du Bac D
+  02-cours.png       Le programme complet
+  03-lecon.png       Des leçons illustrées
+  04-qcm.png         25 QCM pour se tester
+  05-note.png        Votre note tout de suite
+  06-questions.png   Questions de cours
+  07-sujets.png      Sujets du Bac corrigés
+  08-sombre.png      Mode sombre
+
+Google demande au moins 2 captures et en accepte 8 au maximum.
+
+
+7. CONTENU DE L'APPLICATION (questionnaires de la Play Console)
+---------------------------------------------------------------
+
+Accès à l'application :
+  Toutes les fonctionnalités sont accessibles sans identifiant ni compte.
+
+Annonces :
+  Oui, l'application contient des annonces (Google AdMob).
+
+Classification du contenu :
+  Catégorie « Référence, actualités ou éducation ».
+  Pas de violence, pas de contenu à caractère sexuel, pas de langage grossier,
+  pas de jeux d'argent, pas d'échanges entre utilisateurs.
+  À noter : le programme de SVT comprend la reproduction humaine, traitée de
+  façon scolaire avec des schémas d'anatomie.
+
+Public cible :
+  13 ans et plus (élèves de Terminale). Ne pas cocher les tranches d'âge de
+  moins de 13 ans : cela soumettrait l'application aux règles « Familles ».
+
+Identifiant publicitaire :
+  Oui, l'application utilise l'identifiant publicitaire. Motif : Publicité ou marketing.
+
+Application d'actualités : Non
+Application de santé : Non
+Fonctionnalités financières : Non
+Application gouvernementale : Non
+
+
+8. SÉCURITÉ DES DONNÉES (formulaire « Data safety »)
+----------------------------------------------------
+
+L'application ne collecte aucune donnée elle-même : pas de compte, pas de
+serveur. La progression, les favoris et les scores restent sur le téléphone.
+
+Le SDK Google AdMob, lui, collecte des données. À déclarer :
+
+  L'application collecte-t-elle ou partage-t-elle des données ?  Oui
+  Les données sont-elles chiffrées en transit ?                  Oui
+  L'utilisateur peut-il demander la suppression des données ?    Non (aucun compte)
+
+  Données collectées et partagées (par AdMob) :
+    • Position approximative ............. Publicité ou marketing ; Analyse
+    • Interactions avec l'application .... Publicité ou marketing ; Analyse
+    • Diagnostics (plantages, performances) Analyse
+    • Identifiants de l'appareil ou autres (identifiant publicitaire)
+                                           Publicité ou marketing ; Analyse ;
+                                           Prévention de la fraude et sécurité
+
+Vérifiez ces réponses avec la page officielle de Google « Préparer la
+divulgation des données pour Google Play » du SDK Mobile Ads, qui peut évoluer.
+
+Règles de confidentialité : Google exige une adresse web publique dès qu'une
+application contient des annonces. Le texte est fourni dans ce dossier :
+  regles-de-confidentialite.html   page prête à mettre en ligne
+  regles-de-confidentialite.txt    le même texte, sans mise en forme
+Avant de publier la page, remplacez [VOTRE ADRESSE E-MAIL DE CONTACT].
+
+
+9. AVANT D'ENVOYER
+------------------
+
+[ ] AAB signé avec votre clé (app-release.aab)
+[ ] Nom, description courte, description complète
+[ ] Icône, image d'illustration, captures d'écran
+[ ] Catégorie, e-mail d'assistance, règles de confidentialité
+[ ] Questionnaires : annonces, classification, public cible, sécurité des données
+[ ] Pays de diffusion choisis
+[ ] Dans AdMob : associer l'application à sa fiche Play une fois publiée

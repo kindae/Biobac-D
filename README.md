@@ -37,6 +37,7 @@ Ou bien : Android Studio > *Open* > choisir le dossier du projet > bouton *Run*.
 | [docs/CONTENU.md](docs/CONTENU.md) | Ajouter ou corriger une leçon, un QCM, un sujet, une image ; format des fichiers |
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Organisation du code, rôle de chaque fichier, où modifier quoi |
 | [docs/PUBLICITE.md](docs/PUBLICITE.md) | Identifiants AdMob, fréquence des annonces, consentement |
+| [store/](store/README.md) | Dossier Google Play : textes de la fiche, icône, image d'illustration, captures d'écran |
 
 ## Fonctionnalités
 

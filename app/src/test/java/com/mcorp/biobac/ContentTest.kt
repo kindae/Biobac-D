@@ -82,6 +82,15 @@ class ContentTest {
     }
 
     @Test
+    fun foldKeepsLengthSoPositionsMatchTheOriginal() {
+        val original = "La Méiose : étape clé, cœur du sujet"
+        val folded = Content.fold(original)
+        assertEquals(original.length, folded.length)
+        assertEquals("la meiose : etape cle, c", folded.take(24))
+        assertEquals(original.indexOf("étape"), folded.indexOf("etape"))
+    }
+
+    @Test
     fun normalizeRemovesAccentsAndCase() {
         assertEquals("genetique humaine", Content.normalize("  Génétique   HUMAINE "))
     }

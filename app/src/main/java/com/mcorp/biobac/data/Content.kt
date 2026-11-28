@@ -10,7 +10,7 @@ import java.text.Normalizer
 object Content {
     private lateinit var appContext: Context
     private var entries: Map<String, Entry> = emptyMap()
-    @Volatile private var searchIndex: Map<String, String>? = null
+    @Volatile private var searchIndex: Map<String, SearchText>? = null
 
     fun init(context: Context) {
         if (entries.isNotEmpty()) return
@@ -42,11 +42,12 @@ object Content {
         for (entry in entries.values) {
             if (entry.kind == Kind.INDEX) continue
             val title = normalize(entry.displayTitle + " " + entry.title + " " + (entry.group ?: ""))
-            val body = index[entry.id].orEmpty()
+            val text = index[entry.id]
+            val body = text?.folded.orEmpty()
             if (!words.all { title.contains(it) || body.contains(it) }) continue
             val inTitle = words.count { title.contains(it) }
             val position = body.indexOf(words.first())
-            val snippet = if (position >= 0) snippet(body, position) else null
+            val snippet = if (text != null && position >= 0) snippet(text.original, position) else null
             results += SearchResult(entry, snippet, inTitle * 1000 + minOf(occurrences(body, words.first()), 999))
         }
         return results.sortedByDescending { it.score }.take(limit)
@@ -69,10 +70,13 @@ object Content {
         return (if (start > 0) "… " else "") + body.substring(start, end) + (if (end < body.length) " …" else "")
     }
 
-    private fun loadSearchIndex(): Map<String, String> {
+    private fun loadSearchIndex(): Map<String, SearchText> {
         val json = JSONObject(read("content/search.json"))
-        val map = HashMap<String, String>(json.length() * 2)
-        for (key in json.keys()) map[key] = json.getString(key)
+        val map = HashMap<String, SearchText>(json.length() * 2)
+        for (key in json.keys()) {
+            val original = json.getString(key)
+            map[key] = SearchText(original, fold(original))
+        }
         return map
     }
 
@@ -80,6 +84,20 @@ object Content {
         appContext.assets.open(path).use(InputStream::readBytes).toString(Charsets.UTF_8)
 
     // --- Analyse JSON (fonctions pures, testées unitairement) ---------------
+
+    /**
+     * Minuscules sans accents, caractère par caractère : le résultat garde la
+     * même longueur, donc une position trouvée dedans vaut pour le texte d'origine.
+     */
+    fun fold(text: String): String {
+        val out = CharArray(text.length)
+        for (i in text.indices) {
+            val c = text[i]
+            out[i] = if (c.code < 128) c.lowercaseChar()
+            else Normalizer.normalize(c.toString(), Normalizer.Form.NFD)[0].lowercaseChar()
+        }
+        return String(out)
+    }
 
     fun normalize(text: String): String =
         Normalizer.normalize(text.lowercase(), Normalizer.Form.NFD)
@@ -161,5 +179,8 @@ object Content {
     private fun JSONArray?.strings(): List<String> =
         if (this == null) emptyList() else List(length()) { getString(it) }
 }
+
+/** Texte d'un écran pour la recherche : tel qu'écrit, et replié (minuscules sans accents). */
+class SearchText(val original: String, val folded: String)
 
 data class SearchResult(val entry: Entry, val snippet: String?, val score: Int)
