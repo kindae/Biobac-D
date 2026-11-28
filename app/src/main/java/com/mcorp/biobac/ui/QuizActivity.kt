@@ -1,4 +1,4 @@
-package com.kindae.biobacd.ui
+package com.mcorp.biobac.ui
 
 import android.content.Intent
 import android.content.res.ColorStateList
@@ -16,14 +16,14 @@ import androidx.recyclerview.widget.RecyclerView
 import coil.load
 import com.google.android.material.checkbox.MaterialCheckBox
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
-import com.kindae.biobacd.R
-import com.kindae.biobacd.data.Content
-import com.kindae.biobacd.data.Page
-import com.kindae.biobacd.data.Prefs
-import com.kindae.biobacd.data.Question
-import com.kindae.biobacd.data.Quiz
-import com.kindae.biobacd.data.Section
-import com.kindae.biobacd.databinding.ActivityListBinding
+import com.mcorp.biobac.R
+import com.mcorp.biobac.data.Content
+import com.mcorp.biobac.data.Page
+import com.mcorp.biobac.data.Prefs
+import com.mcorp.biobac.data.Question
+import com.mcorp.biobac.data.Quiz
+import com.mcorp.biobac.data.Section
+import com.mcorp.biobac.databinding.ActivityListBinding
 import java.text.DecimalFormat
 import com.google.android.material.R as M
 

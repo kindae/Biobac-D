@@ -1,4 +1,4 @@
-package com.kindae.biobacd.data
+package com.mcorp.biobac.data
 
 /** Métadonnées d'un écran (issues de catalog.json). */
 data class Entry(

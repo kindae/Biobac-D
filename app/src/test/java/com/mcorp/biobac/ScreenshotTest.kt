@@ -1,4 +1,4 @@
-package com.kindae.biobacd
+package com.mcorp.biobac
 
 import android.app.Activity
 import android.content.Intent
@@ -10,13 +10,13 @@ import androidx.recyclerview.widget.RecyclerView
 import androidx.test.core.app.ApplicationProvider
 import com.github.takahirom.roborazzi.captureRoboImage
 import com.google.android.material.button.MaterialButton
-import com.kindae.biobacd.data.Prefs
-import com.kindae.biobacd.ui.EXTRA_ID
-import com.kindae.biobacd.ui.HomeActivity
-import com.kindae.biobacd.ui.IndexActivity
-import com.kindae.biobacd.ui.PageActivity
-import com.kindae.biobacd.ui.QuizActivity
-import com.kindae.biobacd.ui.SearchActivity
+import com.mcorp.biobac.data.Prefs
+import com.mcorp.biobac.ui.EXTRA_ID
+import com.mcorp.biobac.ui.HomeActivity
+import com.mcorp.biobac.ui.IndexActivity
+import com.mcorp.biobac.ui.PageActivity
+import com.mcorp.biobac.ui.QuizActivity
+import com.mcorp.biobac.ui.SearchActivity
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -125,7 +125,7 @@ class ScreenshotTest {
     fun searchAndFavorites() {
         Prefs.toggleFavorite("sn1")
         launch(SearchActivity::class.java) { putExtra(SearchActivity.EXTRA_FAVORITES, true) }.capture("14_favorites")
-        val results = com.kindae.biobacd.data.Content.search("mitose")
+        val results = com.mcorp.biobac.data.Content.search("mitose")
         assertTrue(results.isNotEmpty())
     }
 

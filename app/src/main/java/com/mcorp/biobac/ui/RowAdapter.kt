@@ -1,4 +1,4 @@
-package com.kindae.biobacd.ui
+package com.mcorp.biobac.ui
 
 import android.view.Gravity
 import android.view.LayoutInflater
@@ -8,12 +8,12 @@ import android.widget.LinearLayout
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 import com.google.android.material.progressindicator.LinearProgressIndicator
-import com.kindae.biobacd.R
-import com.kindae.biobacd.data.Entry
-import com.kindae.biobacd.data.Kind
-import com.kindae.biobacd.data.Prefs
-import com.kindae.biobacd.data.Section
-import com.kindae.biobacd.databinding.ItemRowBinding
+import com.mcorp.biobac.R
+import com.mcorp.biobac.data.Entry
+import com.mcorp.biobac.data.Kind
+import com.mcorp.biobac.data.Prefs
+import com.mcorp.biobac.data.Section
+import com.mcorp.biobac.databinding.ItemRowBinding
 
 sealed interface Row {
     data class Progress(val done: Int, val total: Int) : Row

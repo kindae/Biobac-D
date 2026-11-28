@@ -1,12 +1,12 @@
-package com.kindae.biobacd
+package com.mcorp.biobac
 
-import com.kindae.biobacd.data.Block
-import com.kindae.biobacd.data.Content
-import com.kindae.biobacd.data.Kind
-import com.kindae.biobacd.data.Option
-import com.kindae.biobacd.data.Question
-import com.kindae.biobacd.data.Quiz
-import com.kindae.biobacd.data.Section
+import com.mcorp.biobac.data.Block
+import com.mcorp.biobac.data.Content
+import com.mcorp.biobac.data.Kind
+import com.mcorp.biobac.data.Option
+import com.mcorp.biobac.data.Question
+import com.mcorp.biobac.data.Quiz
+import com.mcorp.biobac.data.Section
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull

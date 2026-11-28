@@ -1,4 +1,4 @@
-package com.kindae.biobacd.ui
+package com.mcorp.biobac.ui
 
 import android.os.Bundle
 import androidx.activity.SystemBarStyle
@@ -9,8 +9,8 @@ import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.updateLayoutParams
 import android.view.ViewGroup
 import coil.load
-import com.kindae.biobacd.data.Content
-import com.kindae.biobacd.databinding.ActivityImageBinding
+import com.mcorp.biobac.data.Content
+import com.mcorp.biobac.databinding.ActivityImageBinding
 
 /** Visionneuse plein écran pour agrandir les schémas. */
 class ImageActivity : AppCompatActivity() {

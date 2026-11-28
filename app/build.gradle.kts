@@ -5,16 +5,30 @@ plugins {
     id("org.jetbrains.kotlin.android")
 }
 
-// Identifiants de test officiels de Google, utilisés tant que admobAppId est vide.
-val testAppId = "ca-app-pub-3940256099942544~3347511713"
-val testBannerId = "ca-app-pub-3940256099942544/9214589741"
-val testInterstitialId = "ca-app-pub-3940256099942544/1033173712"
+// Identifiants AdMob : réels (gradle.properties) en release, de test en debug.
+val testAds = mapOf(
+    "app" to "ca-app-pub-3940256099942544~3347511713",
+    "banner" to "ca-app-pub-3940256099942544/9214589741",
+    "interstitial" to "ca-app-pub-3940256099942544/1033173712",
+    "appOpen" to "ca-app-pub-3940256099942544/9257395921",
+)
 
 fun prop(name: String): String =
     (System.getenv(name.uppercase()) ?: findProperty(name) as String?).orEmpty().trim()
 
-val admobAppId = prop("admobAppId")
-val useRealAds = admobAppId.isNotEmpty()
+val realAds = mapOf(
+    "app" to prop("admobAppId"),
+    "banner" to prop("admobBannerId"),
+    "interstitial" to prop("admobInterstitialId"),
+    "appOpen" to prop("admobAppOpenId"),
+).mapValues { (key, value) -> value.ifEmpty { testAds.getValue(key) } }
+
+fun com.android.build.api.dsl.VariantDimension.ads(ids: Map<String, String>) {
+    manifestPlaceholders["admobAppId"] = ids.getValue("app")
+    buildConfigField("String", "BANNER_ID", "\"${ids.getValue("banner")}\"")
+    buildConfigField("String", "INTERSTITIAL_ID", "\"${ids.getValue("interstitial")}\"")
+    buildConfigField("String", "APP_OPEN_ID", "\"${ids.getValue("appOpen")}\"")
+}
 
 // Signature : fichier keystore.properties (local) ou variables d'environnement (CI).
 val keystoreProps = Properties().apply {
@@ -25,19 +39,15 @@ fun signing(name: String): String? =
     System.getenv(name) ?: keystoreProps.getProperty(name)
 
 android {
-    namespace = "com.kindae.biobacd"
+    namespace = "com.mcorp.biobac"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.kindae.biobacd"
+        applicationId = "com.mcorp.biobac"
         minSdk = 24
         targetSdk = 36
-        versionCode = 5
-        versionName = "5.0"
-
-        manifestPlaceholders["admobAppId"] = if (useRealAds) admobAppId else testAppId
-        buildConfigField("String", "BANNER_ID", "\"${if (useRealAds) prop("admobBannerId") else testBannerId}\"")
-        buildConfigField("String", "INTERSTITIAL_ID", "\"${if (useRealAds) prop("admobInterstitialId") else testInterstitialId}\"")
+        versionCode = 1
+        versionName = "1.0"
     }
 
     signingConfigs {
@@ -52,7 +62,11 @@ android {
     }
 
     buildTypes {
+        debug {
+            ads(testAds)
+        }
         release {
+            ads(realAds)
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")

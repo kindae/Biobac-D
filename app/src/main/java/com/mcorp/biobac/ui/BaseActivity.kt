@@ -1,4 +1,4 @@
-package com.kindae.biobacd.ui
+package com.mcorp.biobac.ui
 
 import android.os.Bundle
 import android.view.View
@@ -10,7 +10,7 @@ import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.updatePadding
 import com.google.android.gms.ads.AdView
 import com.google.android.material.appbar.MaterialToolbar
-import com.kindae.biobacd.ads.Ads
+import com.mcorp.biobac.ads.Ads
 
 /** Base commune : affichage bord à bord (obligatoire depuis Android 15) et bannière. */
 abstract class BaseActivity : AppCompatActivity() {

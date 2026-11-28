@@ -1,4 +1,4 @@
-package com.kindae.biobacd.ui
+package com.mcorp.biobac.ui
 
 import android.content.Intent
 import android.os.Bundle
@@ -7,15 +7,15 @@ import android.view.ViewGroup
 import android.widget.LinearLayout
 import android.widget.TextView
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
-import com.kindae.biobacd.BuildConfig
-import com.kindae.biobacd.R
-import com.kindae.biobacd.ads.Ads
-import com.kindae.biobacd.data.Content
-import com.kindae.biobacd.data.Kind
-import com.kindae.biobacd.data.Prefs
-import com.kindae.biobacd.data.Section
-import com.kindae.biobacd.databinding.ActivityHomeBinding
-import com.kindae.biobacd.databinding.ItemRowBinding
+import com.mcorp.biobac.BuildConfig
+import com.mcorp.biobac.R
+import com.mcorp.biobac.ads.Ads
+import com.mcorp.biobac.data.Content
+import com.mcorp.biobac.data.Kind
+import com.mcorp.biobac.data.Prefs
+import com.mcorp.biobac.data.Section
+import com.mcorp.biobac.databinding.ActivityHomeBinding
+import com.mcorp.biobac.databinding.ItemRowBinding
 
 class HomeActivity : BaseActivity() {
     private lateinit var binding: ActivityHomeBinding

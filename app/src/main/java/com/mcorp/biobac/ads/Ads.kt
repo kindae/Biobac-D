@@ -1,6 +1,8 @@
-package com.kindae.biobacd.ads
+package com.mcorp.biobac.ads
 
 import android.app.Activity
+import android.app.Application
+import android.os.Bundle
 import android.content.Context
 import android.os.SystemClock
 import android.util.Log
@@ -12,17 +14,18 @@ import com.google.android.gms.ads.AdView
 import com.google.android.gms.ads.FullScreenContentCallback
 import com.google.android.gms.ads.LoadAdError
 import com.google.android.gms.ads.MobileAds
+import com.google.android.gms.ads.appopen.AppOpenAd
 import com.google.android.gms.ads.interstitial.InterstitialAd
 import com.google.android.gms.ads.interstitial.InterstitialAdLoadCallback
 import com.google.android.ump.ConsentInformation
 import com.google.android.ump.ConsentRequestParameters
 import com.google.android.ump.UserMessagingPlatform
-import com.kindae.biobacd.BuildConfig
-import com.kindae.biobacd.data.Prefs
+import com.mcorp.biobac.BuildConfig
+import com.mcorp.biobac.data.Prefs
 import java.util.concurrent.atomic.AtomicBoolean
 
 /**
- * Publicité AdMob : consentement (UMP) puis bannière et interstitiel.
+ * Publicité AdMob : consentement (UMP), bannière, interstitiel et annonce à l'ouverture.
  * Toute erreur est ignorée pour ne jamais bloquer la lecture hors connexion.
  */
 object Ads {
@@ -36,6 +39,83 @@ object Ads {
     private var loading = false
     private var opens = 0
     private var lastShown = 0L
+
+    // --- Annonce à l'ouverture (retour de l'application au premier plan) ----
+    private const val APP_OPEN_INTERVAL_MS = 3 * 60 * 1000L
+    private const val APP_OPEN_MAX_AGE_MS = 4 * 60 * 60 * 1000L
+    private var appOpen: AppOpenAd? = null
+    private var appOpenLoadedAt = 0L
+    private var appOpenLoading = false
+    private var lastFullScreen = 0L
+    private var showingFullScreen = false
+    private var startedActivities = 0
+
+    /** Suit le passage de l'application au premier plan pour l'annonce à l'ouverture. */
+    fun register(app: Application) {
+        app.registerActivityLifecycleCallbacks(object : Application.ActivityLifecycleCallbacks {
+            override fun onActivityStarted(activity: Activity) {
+                if (startedActivities++ == 0) showAppOpen(activity)
+            }
+
+            override fun onActivityStopped(activity: Activity) {
+                if (startedActivities > 0) startedActivities--
+            }
+
+            override fun onActivityCreated(activity: Activity, state: Bundle?) {}
+            override fun onActivityResumed(activity: Activity) {}
+            override fun onActivityPaused(activity: Activity) {}
+            override fun onActivitySaveInstanceState(activity: Activity, state: Bundle) {}
+            override fun onActivityDestroyed(activity: Activity) {}
+        })
+    }
+
+    private fun preloadAppOpen(context: Context) {
+        val fresh = appOpen != null && SystemClock.elapsedRealtime() - appOpenLoadedAt < APP_OPEN_MAX_AGE_MS
+        if (!ready || appOpenLoading || fresh) return
+        appOpenLoading = true
+        runCatching {
+            AppOpenAd.load(
+                context, BuildConfig.APP_OPEN_ID, AdRequest.Builder().build(),
+                object : AppOpenAd.AppOpenAdLoadCallback() {
+                    override fun onAdLoaded(ad: AppOpenAd) {
+                        appOpen = ad
+                        appOpenLoadedAt = SystemClock.elapsedRealtime()
+                        appOpenLoading = false
+                    }
+
+                    override fun onAdFailedToLoad(error: LoadAdError) {
+                        appOpenLoading = false
+                    }
+                },
+            )
+        }.onFailure { appOpenLoading = false }
+    }
+
+    private fun showAppOpen(activity: Activity) {
+        val now = SystemClock.elapsedRealtime()
+        val ad = appOpen
+        val fresh = ad != null && now - appOpenLoadedAt < APP_OPEN_MAX_AGE_MS
+        val due = lastFullScreen == 0L || now - lastFullScreen >= APP_OPEN_INTERVAL_MS
+        if (ad == null || !fresh || !due || showingFullScreen) {
+            preloadAppOpen(activity.applicationContext)
+            return
+        }
+        appOpen = null
+        showingFullScreen = true
+        lastFullScreen = now
+        ad.fullScreenContentCallback = object : FullScreenContentCallback() {
+            override fun onAdDismissedFullScreenContent() {
+                showingFullScreen = false
+                preloadAppOpen(activity.applicationContext)
+            }
+
+            override fun onAdFailedToShowFullScreenContent(error: AdError) {
+                showingFullScreen = false
+                preloadAppOpen(activity.applicationContext)
+            }
+        }
+        runCatching { ad.show(activity) }.onFailure { showingFullScreen = false }
+    }
 
     /** À appeler une fois depuis l'accueil ; onReady est rappelé quand les annonces sont autorisées. */
     fun start(activity: Activity, onReady: () -> Unit) {
@@ -64,6 +144,7 @@ object Ads {
             activity.runOnUiThread {
                 if (!activity.isFinishing && !activity.isDestroyed) onReady()
                 preload(app)
+                preloadAppOpen(app)
             }
         }.start()
     }
@@ -131,18 +212,25 @@ object Ads {
         interstitial = null
         opens = 0
         lastShown = now
+        lastFullScreen = now
+        showingFullScreen = true
         Prefs.lastInterstitial = System.currentTimeMillis()
         ad.fullScreenContentCallback = object : FullScreenContentCallback() {
             override fun onAdDismissedFullScreenContent() {
+                showingFullScreen = false
                 preload(activity.applicationContext)
                 then()
             }
 
             override fun onAdFailedToShowFullScreenContent(error: AdError) {
+                showingFullScreen = false
                 preload(activity.applicationContext)
                 then()
             }
         }
-        runCatching { ad.show(activity) }.onFailure { then() }
+        runCatching { ad.show(activity) }.onFailure {
+            showingFullScreen = false
+            then()
+        }
     }
 }

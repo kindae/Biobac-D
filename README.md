@@ -1,110 +1,60 @@
 # BiologieBac : Terminale D
 
 Application Android de révision de SVT pour le Bac D : cours intégral, questions de cours,
-QCM, exercices et sujets du Bac corrigés, consultables hors connexion.
+QCM, exercices et sujets du Bac corrigés. Gratuite, sans compte ni connexion à créer,
+contenu consultable hors ligne.
 
-Cette version est une réécriture native (Kotlin) du projet Sketchware d'origine.
-Le contenu des 203 écrans Sketchware a été extrait automatiquement et converti en données
-structurées ; l'application ne compte plus que 6 écrans génériques qui affichent ces données.
+![Icône](docs/play-store-icon.png)
 
 | | |
 |---|---|
-| Identifiant | `com.kindae.biobacd` |
-| Version | 5.0 (code 5) |
+| Identifiant (package) | `com.mcorp.biobac` |
+| Version | 1.0 (code 1) |
 | SDK minimum | 24 (Android 7.0) |
 | SDK cible / compilation | 36 (Android 16) |
+| Langage | Kotlin, vues Android classiques (pas de Compose) |
+| Publicité | AdMob : bannière, interstitiel, annonce à l'ouverture |
 
-## Ce qui a changé par rapport à la version Sketchware
+Le projet est un projet **Gradle / Android Studio standard**. Il ne dépend d'aucun service
+particulier : il s'ouvre et se compile partout où Android Studio ou le JDK 17 sont disponibles.
 
-- **Conforme à Google Play** : `minSdk 24`, `targetSdk 36`, affichage bord à bord, retour prédictif,
-  format AAB.
-- **Beaucoup plus légère** : environ 15 Mo au lieu de 60 Mo (images converties en WebP, code réduit par R8).
-- **QCM réellement interactifs** : on coche, on valide, on obtient la note sur 20 et la correction
-  en couleur. Plus d'attente de 30 secondes. Le meilleur score est conservé.
-- **Questions de cours** : chaque réponse se dévoile individuellement (ou toutes d'un coup depuis le menu).
-- **Progression** : leçons, QCM, exercices et sujets terminés, pourcentage global, « reprendre la lecture ».
-- **Recherche** dans tout le contenu, **favoris**, **partage**.
-- **Confort de lecture** : thème sombre, taille du texte réglable, images agrandissables (pincer pour zoomer),
-  tableaux défilants, mise en page adaptée aux tablettes.
-- **Publicité** : bannière et interstitiel AdMob conservés, avec recueil du consentement (UMP) et
-  interstitiel limité à un toutes les quelques minutes.
-- **Titres de chapitres complets** dans le cours (les abréviations « Vie Caire », « Anat. Gntx »… ont été développées).
+## Démarrage rapide
 
-## Avant de publier
+```bash
+git clone https://github.com/kindae/Biobac-D.git
+cd Biobac-D
+./gradlew assembleDebug      # APK de test : app/build/outputs/apk/debug/app-debug.apk
+./gradlew bundleRelease      # AAB Google Play : app/build/outputs/bundle/release/app-release.aab
+```
 
-1. **Identifiant d'application AdMob.** Le projet Sketchware ne le contenait pas. Tant que
-   `admobAppId` est vide dans `gradle.properties`, l'application affiche des **annonces de test**.
-   Renseignez `admobAppId=ca-app-pub-XXXXXXXXXXXXXXXX~YYYYYYYYYY` (AdMob > Applications >
-   Paramètres de l'application), ou le secret GitHub `ADMOB_APP_ID`.
-2. **Clé de signature.** Pour mettre à jour l'application existante sur Google Play, l'AAB doit être
-   signé avec la **même clé d'importation** que les versions précédentes.
-3. **Fiche Play Console** : l'application utilise l'identifiant publicitaire (AdMob) ; déclarez-le dans
-   « Contenu de l'application ».
+Ou bien : Android Studio > *Open* > choisir le dossier du projet > bouton *Run*.
 
-## Compiler
+## Documentation
 
-### Sans ordinateur : GitHub Actions
-
-Chaque envoi sur GitHub lance le workflow **Android** (onglet *Actions*). Il produit deux fichiers
-téléchargeables : l'APK de test et l'AAB pour Google Play.
-
-Pour que l'AAB soit signé, ajoutez ces secrets dans *Settings > Secrets and variables > Actions* :
-
-| Secret | Contenu |
+| Document | Contenu |
 |---|---|
-| `KEYSTORE_BASE64` | le fichier `.jks` / `.keystore` encodé en base64 |
-| `KEYSTORE_PASSWORD` | mot de passe du keystore |
-| `KEY_ALIAS` | alias de la clé |
-| `KEY_PASSWORD` | mot de passe de la clé |
-| `ADMOB_APP_ID` | identifiant d'application AdMob |
+| [docs/COMPILER-ET-PUBLIER.md](docs/COMPILER-ET-PUBLIER.md) | Installer les outils, compiler, signer, publier sur Google Play, changer de version |
+| [docs/CONTENU.md](docs/CONTENU.md) | Ajouter ou corriger une leçon, un QCM, un sujet, une image ; format des fichiers |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Organisation du code, rôle de chaque fichier, où modifier quoi |
+| [docs/PUBLICITE.md](docs/PUBLICITE.md) | Identifiants AdMob, fréquence des annonces, consentement |
 
-### Avec Android Studio ou en ligne de commande
+## Fonctionnalités
 
-```bash
-./gradlew assembleDebug        # APK de test
-./gradlew bundleRelease        # AAB pour Google Play
-./gradlew testDebugUnitTest    # tests
-./gradlew testDebugUnitTest -Pscreenshots   # + captures d'écran dans app/build/screenshots
-```
+- **QCM interactifs** : on coche, on valide, on obtient la note sur 20 et la correction en couleur.
+  Le meilleur score est conservé.
+- **Questions de cours** : chaque réponse se dévoile individuellement, ou toutes depuis le menu.
+- **Progression** par rubrique, pourcentage global, reprise de la dernière lecture.
+- **Recherche** dans tout le contenu, **favoris**, **partage**.
+- **Confort de lecture** : thème sombre, taille du texte réglable, images agrandissables,
+  tableaux défilants, mise en page tablette.
 
-Pour signer en local, créez `keystore.properties` à la racine (fichier ignoré par git) :
+## Origine du contenu
 
-```properties
-KEYSTORE_FILE=ma-cle.jks
-KEYSTORE_PASSWORD=...
-KEY_ALIAS=...
-KEY_PASSWORD=...
-```
+Le contenu provient du projet Sketchware d'origine (203 écrans). Il a été extrait par
+`tools/import_sketchware.py` et converti en fichiers JSON et en images WebP
+(`app/src/main/assets`). L'application n'a plus besoin de Sketchware.
 
-## Modifier le contenu
+Éléments absents de la sauvegarde Sketchware, donc non repris :
 
-Le contenu se trouve dans `app/src/main/assets` :
-
-- `content/catalog.json` : liste de tous les écrans ;
-- `content/pages/<id>.json` : un fichier par leçon, sujet, corrigé, QCM ou sommaire ;
-- `content/search.json` : texte utilisé par la recherche ;
-- `img/` : les images au format WebP.
-
-Si vous continuez à éditer le contenu dans Sketchware, exportez la sauvegarde `.swb` puis
-régénérez tout :
-
-```bash
-pip install cryptography pillow
-python3 tools/import_sketchware.py Biobac.swb app/src/main/assets
-```
-
-## Organisation du code
-
-```
-app/src/main/java/com/kindae/biobacd/
-  data/   Content (lecture du contenu, recherche), Prefs (progression, favoris), Quiz (notation)
-  ui/     HomeActivity, IndexActivity, PageActivity, QuizActivity, SearchActivity, ImageActivity
-  ads/    Ads (consentement, bannière, interstitiel)
-tools/import_sketchware.py   convertisseur .swb -> contenu
-```
-
-## Contenu absent de la sauvegarde Sketchware
-
-- Six images référencées par le projet n'étaient pas dans la sauvegarde (`tnp5`, `tnp6`, `tnp7`,
-  `tnp9`, `vvv`, `qcm54`) : elles sont simplement omises.
-- Les écrans `cor213`, `cor214` et `courenfo` n'étaient reliés à aucun menu : ils ne sont pas repris.
+- six images (`tnp5`, `tnp6`, `tnp7`, `tnp9`, `vvv`, `qcm54`) ;
+- trois écrans qui n'étaient reliés à aucun menu (`cor213`, `cor214`, `courenfo`).

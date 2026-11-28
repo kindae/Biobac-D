@@ -1,15 +1,15 @@
-package com.kindae.biobacd.ui
+package com.mcorp.biobac.ui
 
 import android.content.Intent
 import android.os.Bundle
 import androidx.recyclerview.widget.LinearLayoutManager
-import com.kindae.biobacd.R
-import com.kindae.biobacd.ads.Ads
-import com.kindae.biobacd.data.Content
-import com.kindae.biobacd.data.Page
-import com.kindae.biobacd.data.Prefs
-import com.kindae.biobacd.data.Section
-import com.kindae.biobacd.databinding.ActivityListBinding
+import com.mcorp.biobac.R
+import com.mcorp.biobac.ads.Ads
+import com.mcorp.biobac.data.Content
+import com.mcorp.biobac.data.Page
+import com.mcorp.biobac.data.Prefs
+import com.mcorp.biobac.data.Section
+import com.mcorp.biobac.databinding.ActivityListBinding
 
 /** Sommaire d'une rubrique : chapitres et leçons, avec la progression. */
 class IndexActivity : BaseActivity() {

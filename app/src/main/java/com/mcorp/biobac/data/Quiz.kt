@@ -1,4 +1,4 @@
-package com.kindae.biobacd.data
+package com.mcorp.biobac.data
 
 /** Correction d'un QCM : une question est juste si les cases cochées sont exactement les bonnes. */
 object Quiz {

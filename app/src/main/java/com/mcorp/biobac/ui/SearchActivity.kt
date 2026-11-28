@@ -1,4 +1,4 @@
-package com.kindae.biobacd.ui
+package com.mcorp.biobac.ui
 
 import android.os.Bundle
 import android.os.Handler
@@ -11,11 +11,11 @@ import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.widget.doAfterTextChanged
 import androidx.recyclerview.widget.LinearLayoutManager
-import com.kindae.biobacd.R
-import com.kindae.biobacd.data.Content
-import com.kindae.biobacd.data.Prefs
-import com.kindae.biobacd.data.Section
-import com.kindae.biobacd.databinding.ActivityListBinding
+import com.mcorp.biobac.R
+import com.mcorp.biobac.data.Content
+import com.mcorp.biobac.data.Prefs
+import com.mcorp.biobac.data.Section
+import com.mcorp.biobac.databinding.ActivityListBinding
 import java.util.concurrent.Executors
 
 /** Recherche plein texte, ou liste des favoris (EXTRA_FAVORITES). */

@@ -1,4 +1,4 @@
-package com.kindae.biobacd.ui
+package com.mcorp.biobac.ui
 
 import android.content.ActivityNotFoundException
 import android.content.Context
@@ -17,12 +17,12 @@ import androidx.core.graphics.ColorUtils
 import androidx.recyclerview.widget.RecyclerView
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.google.android.material.slider.Slider
-import com.kindae.biobacd.R
-import com.kindae.biobacd.data.Content
-import com.kindae.biobacd.data.Entry
-import com.kindae.biobacd.data.Kind
-import com.kindae.biobacd.data.Prefs
-import com.kindae.biobacd.data.Section
+import com.mcorp.biobac.R
+import com.mcorp.biobac.data.Content
+import com.mcorp.biobac.data.Entry
+import com.mcorp.biobac.data.Kind
+import com.mcorp.biobac.data.Prefs
+import com.mcorp.biobac.data.Section
 
 const val EXTRA_ID = "id"
 

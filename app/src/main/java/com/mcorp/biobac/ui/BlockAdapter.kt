@@ -1,4 +1,4 @@
-package com.kindae.biobacd.ui
+package com.mcorp.biobac.ui
 
 import android.content.Context
 import android.content.Intent
@@ -18,11 +18,11 @@ import android.widget.TextView
 import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.RecyclerView
 import coil.load
-import com.kindae.biobacd.R
-import com.kindae.biobacd.data.Block
-import com.kindae.biobacd.data.Content
-import com.kindae.biobacd.data.Page
-import com.kindae.biobacd.data.Prefs
+import com.mcorp.biobac.R
+import com.mcorp.biobac.data.Block
+import com.mcorp.biobac.data.Content
+import com.mcorp.biobac.data.Page
+import com.mcorp.biobac.data.Prefs
 import com.google.android.material.R as M
 
 /** Affiche le contenu d'une leçon, d'un sujet ou d'un corrigé. */

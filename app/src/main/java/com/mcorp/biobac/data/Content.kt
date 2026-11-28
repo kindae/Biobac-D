@@ -1,4 +1,4 @@
-package com.kindae.biobacd.data
+package com.mcorp.biobac.data
 
 import android.content.Context
 import org.json.JSONArray

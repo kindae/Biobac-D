@@ -1,9 +1,10 @@
-package com.kindae.biobacd
+package com.mcorp.biobac
 
 import android.app.Application
 import androidx.appcompat.app.AppCompatDelegate
-import com.kindae.biobacd.data.Content
-import com.kindae.biobacd.data.Prefs
+import com.mcorp.biobac.ads.Ads
+import com.mcorp.biobac.data.Content
+import com.mcorp.biobac.data.Prefs
 
 class App : Application() {
     override fun onCreate() {
@@ -11,5 +12,6 @@ class App : Application() {
         Prefs.init(this)
         Content.init(this)
         AppCompatDelegate.setDefaultNightMode(Prefs.nightMode)
+        Ads.register(this)
     }
 }

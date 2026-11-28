@@ -1,9 +1,9 @@
-package com.kindae.biobacd.data
+package com.mcorp.biobac.data
 
 import androidx.annotation.ColorRes
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
-import com.kindae.biobacd.R
+import com.mcorp.biobac.R
 
 /** Rubriques affichées sur l'accueil ; rootId est l'écran ouvert. */
 enum class Section(

@@ -1,17 +1,17 @@
-package com.kindae.biobacd.ui
+package com.mcorp.biobac.ui
 
 import android.os.Bundle
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.google.android.material.snackbar.Snackbar
-import com.kindae.biobacd.BuildConfig
-import com.kindae.biobacd.R
-import com.kindae.biobacd.data.Content
-import com.kindae.biobacd.data.Kind
-import com.kindae.biobacd.data.Page
-import com.kindae.biobacd.data.Prefs
-import com.kindae.biobacd.data.Section
-import com.kindae.biobacd.databinding.ActivityListBinding
+import com.mcorp.biobac.BuildConfig
+import com.mcorp.biobac.R
+import com.mcorp.biobac.data.Content
+import com.mcorp.biobac.data.Kind
+import com.mcorp.biobac.data.Page
+import com.mcorp.biobac.data.Prefs
+import com.mcorp.biobac.data.Section
+import com.mcorp.biobac.databinding.ActivityListBinding
 
 /** Lecture d'une leçon, d'un sujet, d'un corrigé ou de questions de cours. */
 class PageActivity : BaseActivity() {
