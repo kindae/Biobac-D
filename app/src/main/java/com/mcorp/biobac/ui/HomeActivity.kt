@@ -65,11 +65,11 @@ class HomeActivity : BaseActivity() {
         addLink(box, R.string.link_whatsapp, R.drawable.ic_open) {
             Nav.openUrl(this, "https://whatsapp.com/channel/0029VaIeMW2CRs1iFq2gpS3I")
         }
-        addLink(box, R.string.link_facebook, R.drawable.ic_open) {
-            Nav.openUrl(this, "https://www.facebook.com/profile.php?id=61556022333308")
+        addLink(box, R.string.link_youtube, R.drawable.ic_open) {
+            Nav.openUrl(this, "https://youtube.com/@svt_kindae")
         }
-        addLink(box, R.string.link_apps, R.drawable.ic_open) {
-            Nav.openUrl(this, "https://play.google.com/store/search?q=pub:Kinda-e")
+        addLink(box, R.string.link_kindae, R.drawable.ic_open) {
+            Nav.openUrl(this, "https://kinda-e.com")
         }
         addLink(box, R.string.link_rate, R.drawable.ic_star) {
             Nav.openUrl(this, "https://play.google.com/store/apps/details?id=${BuildConfig.APPLICATION_ID}")
