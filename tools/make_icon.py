@@ -4,7 +4,8 @@
 Usage : python3 tools/make_icon.py            (depuis la racine du projet)
 
 Le dessin (une hélice d'ADN qui s'élève d'un livre ouvert, avec une jeune
-pousse) est tracé par ce script : modifiez les couleurs ou les formes ici,
+pousse) est tracé par ce script, puis les écritures d'origine
+(tools/logo_text.png) sont placées dessous : modifiez les couleurs ou les formes ici,
 relancez-le, et toutes les tailles sont régénérées, y compris l'icône
 512 x 512 demandée par Google Play (docs/play-store-icon.png).
 """
@@ -108,6 +109,24 @@ def draw_art():
     return img.resize((SIZE, SIZE), Image.LANCZOS)
 
 
+def with_text(art):
+    """Ajoute sous le dessin les écritures d'origine (« BiologieBac », « Terminal D »).
+
+    Elles proviennent du logo d'origine et sont conservées telles quelles dans
+    tools/logo_text.png ; remplacez ce fichier pour changer le texte.
+    """
+    text = Image.open(os.path.join(os.path.dirname(__file__), "logo_text.png")).convert("RGBA")
+    drawing = art.crop(art.getbbox())
+    drawing.thumbnail((SIZE, int(SIZE * 0.60)), Image.LANCZOS)
+    width = int(SIZE * 0.86)
+    text = text.resize((width, int(text.height * width / text.width)), Image.LANCZOS)
+    gap = int(SIZE * 0.05)
+    out = Image.new("RGBA", (SIZE, drawing.height + gap + text.height), (0, 0, 0, 0))
+    out.alpha_composite(drawing, ((SIZE - drawing.width) // 2, 0))
+    out.alpha_composite(text, ((SIZE - width) // 2, drawing.height + gap))
+    return out
+
+
 def canvas(art, size, fraction, background=(255, 255, 255, 255)):
     """Place le dessin, réduit à `fraction` de la toile, au centre d'un carré."""
     out = Image.new("RGBA", (size, size), background)
@@ -133,17 +152,17 @@ def masked(image, shape):
 
 def main():
     res = "app/src/main/res"
-    art = draw_art()
+    art = with_text(draw_art())
     os.makedirs(f"{res}/drawable-nodpi", exist_ok=True)
     os.makedirs("docs", exist_ok=True)
     # Icône adaptative : le dessin tient dans la zone de sécurité centrale (66 %).
-    canvas(art, 432, 0.56).save(f"{res}/drawable-nodpi/ic_launcher_foreground.png", optimize=True)
-    canvas(art, 576, 0.42).save(f"{res}/drawable-nodpi/splash_icon.png", optimize=True)
+    canvas(art, 432, 0.58).save(f"{res}/drawable-nodpi/ic_launcher_foreground.png", optimize=True)
+    canvas(art, 576, 0.44).save(f"{res}/drawable-nodpi/splash_icon.png", optimize=True)
     for density, size in {"mdpi": 48, "hdpi": 72, "xhdpi": 96, "xxhdpi": 144, "xxxhdpi": 192}.items():
         os.makedirs(f"{res}/mipmap-{density}", exist_ok=True)
-        masked(canvas(art, size, 0.74), "square").save(f"{res}/mipmap-{density}/ic_launcher.png", optimize=True)
-        masked(canvas(art, size, 0.64), "round").save(f"{res}/mipmap-{density}/ic_launcher_round.png", optimize=True)
-    canvas(art, 512, 0.74).convert("RGB").save("docs/play-store-icon.png", optimize=True)
+        masked(canvas(art, size, 0.80), "square").save(f"{res}/mipmap-{density}/ic_launcher.png", optimize=True)
+        masked(canvas(art, size, 0.66), "round").save(f"{res}/mipmap-{density}/ic_launcher_round.png", optimize=True)
+    canvas(art, 512, 0.80).convert("RGB").save("docs/play-store-icon.png", optimize=True)
     print("icônes générées")
 
 
