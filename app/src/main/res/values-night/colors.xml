@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#A9D66A</color>
+    <color name="on_primary">#213600</color>
+    <color name="primary_container">#314F00</color>
+    <color name="on_primary_container">#C6EF8C</color>
+    <color name="secondary">#C0CBAD</color>
+    <color name="on_secondary">#2A331E</color>
+    <color name="secondary_container">#404A33</color>
+    <color name="on_secondary_container">#DCE7C8</color>
+    <color name="tertiary">#A0D0CC</color>
+    <color name="on_tertiary">#003735</color>
+    <color name="tertiary_container">#1F4E4B</color>
+    <color name="on_tertiary_container">#BBECE8</color>
+    <color name="surface">#12140E</color>
+    <color name="on_surface">#E3E3D8</color>
+    <color name="surface_variant">#44483D</color>
+    <color name="on_surface_variant">#C5C8BA</color>
+    <color name="outline">#8F9285</color>
+    <color name="outline_variant">#44483D</color>
+    <color name="surface_lowest">#0D0F09</color>
+    <color name="surface_low">#1A1C16</color>
+    <color name="surface_container">#1E201A</color>
+    <color name="surface_high">#282B24</color>
+    <color name="surface_highest">#33362E</color>
+
+    <color name="quiz_ok_bg">#1F4D24</color>
+    <color name="quiz_ok_fg">#B7E4B9</color>
+    <color name="quiz_ko_bg">#5C1F1B</color>
+    <color name="quiz_ko_fg">#FFB4AB</color>
+    <color name="table_header">#3A444A</color>
+    <color name="table_stripe">#252B2E</color>
+    <color name="tip_bg">#3D3210</color>
+    <color name="tip_fg">#F5DF9C</color>
+
+    <color name="section_cours">#81C784</color>
+    <color name="section_questions">#4DD0E1</color>
+    <color name="section_qcm">#CE93D8</color>
+    <color name="section_exercices">#FFB74D</color>
+    <color name="section_sujets">#90CAF9</color>
+    <color name="section_methodologie">#F48FB1</color>
+    <color name="section_conseils">#FFD54F</color>
+    <color name="section_apropos">#B0BEC5</color>
+</resources>

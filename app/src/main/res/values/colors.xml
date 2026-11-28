@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#8BC34A</color>
+    <color name="primary">#426900</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#C6EF8C</color>
+    <color name="on_primary_container">#112000</color>
+    <color name="secondary">#586249</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="secondary_container">#DCE7C8</color>
+    <color name="on_secondary_container">#161E0B</color>
+    <color name="tertiary">#386663</color>
+    <color name="on_tertiary">#FFFFFF</color>
+    <color name="tertiary_container">#D3F1EE</color>
+    <color name="on_tertiary_container">#00201E</color>
+    <color name="surface">#FAFBF2</color>
+    <color name="on_surface">#1A1C16</color>
+    <color name="surface_variant">#E1E4D5</color>
+    <color name="on_surface_variant">#44483D</color>
+    <color name="outline">#75796C</color>
+    <color name="outline_variant">#C5C8BA</color>
+    <color name="surface_lowest">#FFFFFF</color>
+    <color name="surface_low">#F4F5EA</color>
+    <color name="surface_container">#EEEFE4</color>
+    <color name="surface_high">#E8E9DE</color>
+    <color name="surface_highest">#E2E3D8</color>
+
+    <color name="quiz_ok_bg">#D7F0D2</color>
+    <color name="quiz_ok_fg">#1B5E20</color>
+    <color name="quiz_ko_bg">#FBD9D7</color>
+    <color name="quiz_ko_fg">#B3261E</color>
+    <color name="table_header">#CFD8DC</color>
+    <color name="table_stripe">#ECEFF1</color>
+    <color name="tip_bg">#FFF4D6</color>
+    <color name="tip_fg">#5C4300</color>
+
+    <color name="section_cours">#2E7D32</color>
+    <color name="section_questions">#00838F</color>
+    <color name="section_qcm">#7B1FA2</color>
+    <color name="section_exercices">#E65100</color>
+    <color name="section_sujets">#1565C0</color>
+    <color name="section_methodologie">#AD1457</color>
+    <color name="section_conseils">#B28704</color>
+    <color name="section_apropos">#546E7A</color>
+    <color name="splash_bg">#FFFFFF</color>
+</resources>

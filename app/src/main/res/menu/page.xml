@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/action_favorite" android:icon="@drawable/ic_star_border" android:title="@string/action_favorite_add" app:showAsAction="always" />
+    <item android:id="@+id/action_text_size" android:icon="@drawable/ic_text_size" android:title="@string/action_text_size" app:showAsAction="ifRoom" />
+    <item android:id="@+id/action_answers" android:icon="@drawable/ic_visibility" android:title="@string/action_show_all" android:visible="false" app:showAsAction="never" />
+    <item android:id="@+id/action_share" android:icon="@drawable/ic_share" android:title="@string/action_share" app:showAsAction="never" />
+</menu>

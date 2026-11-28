@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BiologieBac : Terminale D</string>
+    <string name="app_short">BiologieBac</string>
+    <string name="app_tagline">SVT · Terminale D</string>
+
+    <string name="section_cours">Cours intégral</string>
+    <string name="section_cours_desc">Toutes les leçons du programme, chapitre par chapitre.</string>
+    <string name="section_questions">Questions de cours</string>
+    <string name="section_questions_desc">Mémorisez l\'essentiel, réponses à la demande.</string>
+    <string name="section_qcm">QCM corrigés</string>
+    <string name="section_qcm_desc">Testez-vous et obtenez votre note immédiatement.</string>
+    <string name="section_exercices">Exercices corrigés</string>
+    <string name="section_exercices_desc">Entraînez-vous sur un point précis du programme.</string>
+    <string name="section_sujets">Sujets du Bac D</string>
+    <string name="section_sujets_desc">Annales corrigées, dans les conditions de l\'examen.</string>
+    <string name="section_methodologie">Méthodologie</string>
+    <string name="section_methodologie_desc">Analyser, interpréter, formuler une hypothèse.</string>
+    <string name="section_conseils">Conseils pratiques</string>
+    <string name="section_conseils_desc">Discipline, organisation et jour de l\'examen.</string>
+    <string name="section_apropos">À propos</string>
+    <string name="section_apropos_desc">L\'application et son auteur.</string>
+
+    <string name="home_hero_title">Réussir la SVT au Bac D</string>
+    <string name="home_hero_text">Cours, annales, QCM et exercices corrigés, disponibles hors connexion.</string>
+    <string name="home_progress">%1$d %% du programme terminé</string>
+    <string name="home_continue">Reprendre</string>
+    <string name="home_continue_label">Dernière lecture</string>
+    <string name="home_learn">Apprendre</string>
+    <string name="home_practice">S\'entraîner</string>
+    <string name="home_method">Bien se préparer</string>
+    <string name="home_more">Plus</string>
+    <string name="link_facebook">Page Facebook</string>
+    <string name="link_whatsapp">Chaîne WhatsApp</string>
+    <string name="link_apps">Autres applications</string>
+    <string name="link_rate">Noter l\'application</string>
+    <string name="link_share">Partager l\'application</string>
+    <string name="share_text">BiologieBac : cours, QCM et sujets corrigés de SVT pour la Terminale D.\nhttps://play.google.com/store/apps/details?id=%1$s</string>
+    <string name="share_page_text">%1$s — BiologieBac\nhttps://play.google.com/store/apps/details?id=%2$s</string>
+    <string name="no_app_found">Aucune application ne peut ouvrir ce lien.</string>
+
+    <string name="action_search">Rechercher</string>
+    <string name="action_favorites">Favoris</string>
+    <string name="action_favorite_add">Ajouter aux favoris</string>
+    <string name="action_favorite_remove">Retirer des favoris</string>
+    <string name="action_text_size">Taille du texte</string>
+    <string name="action_theme">Thème</string>
+    <string name="action_share">Partager</string>
+    <string name="action_show_all">Afficher toutes les réponses</string>
+    <string name="action_hide_all">Masquer toutes les réponses</string>
+    <string name="action_privacy">Confidentialité des annonces</string>
+    <string name="theme_system">Comme le système</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_dark">Sombre</string>
+    <string name="favorite_added">Ajouté aux favoris</string>
+    <string name="favorite_removed">Retiré des favoris</string>
+    <string name="text_size_sample">Aperçu du texte des leçons</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Annuler</string>
+
+    <string name="index_progress">%1$d sur %2$d terminés</string>
+    <string name="item_done">Terminé</string>
+    <string name="item_score">Meilleur score : %1$d/%2$d</string>
+    <string name="item_questions">%1$d questions</string>
+
+    <string name="page_mark_done">Marquer comme terminé</string>
+    <string name="page_done">Terminé ✓</string>
+    <string name="page_see_correction">Voir le corrigé</string>
+    <string name="answer_show">Afficher la réponse</string>
+    <string name="answer_label">Réponse</string>
+    <string name="image_open">Agrandir l\'image</string>
+    <string name="image_title">Figure</string>
+    <string name="page_missing">Ce contenu est introuvable.</string>
+
+    <string name="quiz_intro">Cochez la ou les bonnes réponses, puis validez pour voir votre note.</string>
+    <string name="quiz_validate">Valider mes réponses</string>
+    <string name="quiz_retry">Recommencer</string>
+    <string name="quiz_answered">%1$d / %2$d questions répondues</string>
+    <string name="quiz_score">%1$d / %2$d</string>
+    <string name="quiz_score_note">Note : %1$s / 20</string>
+    <string name="quiz_result_great">Excellent travail !</string>
+    <string name="quiz_result_good">Bien joué, continuez ainsi.</string>
+    <string name="quiz_result_fair">C\'est un début : revoyez les points en rouge.</string>
+    <string name="quiz_result_low">Reprenez la leçon puis réessayez.</string>
+    <string name="quiz_new_best">Nouveau record personnel !</string>
+    <string name="quiz_confirm_title">Valider le QCM ?</string>
+    <string name="quiz_confirm_text">Il reste %1$d question(s) sans réponse.</string>
+    <string name="quiz_question_number">Question %1$d</string>
+    <string name="quiz_correct">Bonne réponse</string>
+    <string name="quiz_wrong">Réponse incorrecte</string>
+
+    <string name="search_hint">Rechercher une leçon, un mot-clé…</string>
+    <string name="search_empty">Tapez au moins deux lettres pour lancer la recherche.</string>
+    <string name="search_none">Aucun résultat pour « %1$s ».</string>
+    <string name="favorites_empty">Aucun favori pour l\'instant.\nTouchez l\'étoile dans une leçon pour la retrouver ici.</string>
+</resources>
