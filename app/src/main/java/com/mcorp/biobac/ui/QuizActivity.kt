@@ -74,6 +74,9 @@ class QuizActivity : BaseActivity() {
         binding.actions.show(true)
         binding.bottomText.show(true)
         binding.primaryButton.show(true)
+        // Le bouton garde sa largeur naturelle ; le texte d'état prend la place restante.
+        binding.primaryButton.layoutParams = LinearLayout.LayoutParams(-2, -2)
+        binding.primaryButton.maxLines = 1
         binding.primaryButton.setOnClickListener { if (validated) restart() else confirmValidate() }
         refreshBottomBar()
     }

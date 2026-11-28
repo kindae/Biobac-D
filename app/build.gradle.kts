@@ -93,7 +93,7 @@ android {
         unitTests.isIncludeAndroidResources = true
         unitTests.all {
             // Les captures d'écran (Robolectric) sont facultatives : ./gradlew test -Pscreenshots
-            if (!project.hasProperty("screenshots")) it.exclude("**/ScreenshotTest*")
+            if (!project.hasProperty("screenshots")) it.exclude("**/*ScreenshotTest*")
             it.systemProperty("robolectric.graphicsMode", "NATIVE")
             it.systemProperty("roborazzi.test.record", "true")
             it.systemProperty("robolectric.pixelCopyRenderMode", "hardware")

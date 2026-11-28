@@ -73,9 +73,9 @@
     <string name="page_missing">Ce contenu est introuvable.</string>
 
     <string name="quiz_intro">Cochez la ou les bonnes réponses, puis validez pour voir votre note.</string>
-    <string name="quiz_validate">Valider mes réponses</string>
+    <string name="quiz_validate">Valider</string>
     <string name="quiz_retry">Recommencer</string>
-    <string name="quiz_answered">%1$d / %2$d questions répondues</string>
+    <string name="quiz_answered">%1$d / %2$d répondues</string>
     <string name="quiz_score">%1$d / %2$d</string>
     <string name="quiz_score_note">Note : %1$s / 20</string>
     <string name="quiz_result_great">Excellent travail !</string>

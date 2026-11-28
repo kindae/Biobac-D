@@ -341,10 +341,9 @@ def plain_text(page):
     for q in page.get("questions", []):
         parts.append(q["text"])
         parts.extend(o["label"] for o in q["options"])
-    text = " ".join(parts)
-    text = unicodedata.normalize("NFD", text.lower())
-    text = "".join(c for c in text if unicodedata.category(c) != "Mn")
-    return " ".join(text.split())
+    # Texte d'origine (casse et accents conservés) : l'application le normalise
+    # elle-même pour chercher, et l'affiche tel quel dans les extraits.
+    return " ".join(unicodedata.normalize("NFC", " ".join(parts)).split())
 
 
 def main(swb_path, out_dir):
