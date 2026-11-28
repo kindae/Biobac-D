@@ -68,7 +68,7 @@ class HomeActivity : BaseActivity() {
         addLink(box, R.string.link_youtube, R.drawable.ic_open) {
             Nav.openUrl(this, "https://youtube.com/@svt_kindae")
         }
-        addLink(box, R.string.link_kindae, R.drawable.ic_open) {
+        addLink(box, R.string.link_website, R.drawable.ic_open) {
             Nav.openUrl(this, "https://kinda-e.com")
         }
         addLink(box, R.string.link_rate, R.drawable.ic_star) {

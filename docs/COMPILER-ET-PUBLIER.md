@@ -120,7 +120,7 @@ Puis recompiler l'AAB et le signer **avec la même clé**.
 | Nom affiché | `app_name` dans `app/src/main/res/values/strings.xml` |
 | Icône | `python3 tools/make_icon.py` (le dessin est décrit dans ce script) |
 | Couleurs | `app/src/main/res/values/colors.xml` et `values-night/colors.xml` |
-| Liens WhatsApp, YouTube, Kinda-e, note Play | `ui/HomeActivity.kt`, fonction `buildSections` |
+| Liens WhatsApp, YouTube, site web, note Play | `ui/HomeActivity.kt`, fonction `buildSections` |
 
 Le `namespace` et les dossiers `com/mcorp/biobac` du code Kotlin peuvent rester inchangés
 même si `applicationId` change.

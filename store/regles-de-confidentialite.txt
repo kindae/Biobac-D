@@ -5,7 +5,7 @@ Dernière mise à jour : 28 novembre 2026
 
 Les présentes règles expliquent quelles données sont traitées lorsque vous
 utilisez l'application Android « BiologieBac : Terminale D » (identifiant
-com.mcorp.biobac), éditée par Kinda-e (ci-après « nous »).
+com.mcorp.biobac), éditée par M-Corp (ci-après « nous »).
 
 
 1. EN RÉSUMÉ
@@ -146,6 +146,6 @@ l'application.
 
 11. CONTACT
 
-Kinda-e
+M-Corp
 Site web : https://kinda-e.com
-E-mail : [VOTRE ADRESSE E-MAIL DE CONTACT]
+E-mail : vtblog82@gmail.com
