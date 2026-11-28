@@ -64,7 +64,7 @@ Les corrigés sont des propositions rédigées pour vous aider à réviser ; ils
 
 Bonne révision et bon courage pour le Bac !
 
-Une application Kinda-e — https://kinda-e.com
+Une application M-Corp — https://kinda-e.com
 
 
 3. NOUVEAUTÉS DE CETTE VERSION (500 caractères max)
@@ -91,7 +91,8 @@ Tags Play Console suggérés : Enseignement ; Guides d'étude ; Sciences
 --------------
 
 Site web : https://kinda-e.com
-E-mail d'assistance : (à renseigner — adresse visible publiquement sur la fiche)
+E-mail d'assistance : vtblog82@gmail.com
+Développeur / éditeur : M-Corp
 Chaîne YouTube : https://youtube.com/@svt_kindae
 Chaîne WhatsApp : https://whatsapp.com/channel/0029VaIeMW2CRs1iFq2gpS3I
 Règles de confidentialité : adresse web de la page regles-de-confidentialite.html
@@ -174,7 +175,6 @@ Règles de confidentialité : Google exige une adresse web publique dès qu'une
 application contient des annonces. Le texte est fourni dans ce dossier :
   regles-de-confidentialite.html   page prête à mettre en ligne
   regles-de-confidentialite.txt    le même texte, sans mise en forme
-Avant de publier la page, remplacez [VOTRE ADRESSE E-MAIL DE CONTACT].
 
 
 9. AVANT D'ENVOYER

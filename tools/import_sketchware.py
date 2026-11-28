@@ -89,7 +89,18 @@ def activity_name(screen):
     return screen[0].upper() + screen[1:] + "Activity"
 
 
+# Corrections appliquées au texte du projet Sketchware : éditeur et contact
+# de la page « À propos » (l'application est publiée par M-Corp).
+TEXT_FIXES = [
+    ("Mise en ligne par Kinda-e", "Mise en ligne par M-Corp"),
+    ("+243829347930\n", ""),
+    ("henryfiti1@gmail.com", "vtblog82@gmail.com"),
+]
+
+
 def clean(text):
+    for old, new in TEXT_FIXES:
+        text = text.replace(old, new)
     text = text.replace("\r\n", "\n").replace("\r", "\n").replace(" ", " ")
     text = "\n".join(l.rstrip() for l in text.split("\n"))
     text = re.sub(r"\n{3,}", "\n\n", text)
